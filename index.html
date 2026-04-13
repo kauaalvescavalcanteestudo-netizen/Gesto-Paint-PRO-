@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Gesto Paint PRO++</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+</head>
+
+<body>
+
+<div class="ui">
+    <b>Gesto Paint PRO++</b><br>
+    🤏 Pinça → desenhar<br>
+    ✊ Mão fechada → borracha<br>
+    ✌️ Dois dedos → cor aleatória<br>
+    🖐️ Mão aberta → limpar<br>
+    💾 S → salvar | Z → desfazer | Y → refazer
+    <div id="status"></div>
+</div>
+
+<div id="cursor"></div>
+<div id="mode-indicator"></div>
+<video id="webcam" autoplay playsinline></video>
+<canvas id="canvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
